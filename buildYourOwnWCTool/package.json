@@ -1,0 +1,32 @@
+{
+  "name": "buildyourownwctool",
+  "version": "1.0.0",
+  "description": "This challenge is to build my own version of the Unix command line tool wc.",
+  "main": "index.ts",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "word-count",
+    "line-count",
+    "byte-count",
+    "character-count",
+    "cli",
+    "command-line",
+    "unix",
+    "text-processing"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/iamchiranjeebpanda01/buildYourOwnXYZ.git"
+  },
+  "bin": {
+    "ccwc" : "./index.ts"
+  },
+  "author": "Chiranjeeb Panda",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^26.6.12"
+  }
+}
